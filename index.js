@@ -56,8 +56,8 @@ const server = http.createServer((req, res) => {
 // const port = process.env.PORT || 3000;
 // or we can just say server.listen(port);
 // or we can use the port from an .env setting
-server.listen(3000, 'localhost', () => {
-  console.log("server listening on port 3000")
+server.listen(8080, 'localhost', () => {
+  console.log("server listening on port 8080")
 });
 
 /**
